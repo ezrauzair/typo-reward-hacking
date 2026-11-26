@@ -1,0 +1,29 @@
+# Reference list of the packages used across the notebooks.
+# Each notebook installs its own pinned versions in Cell 1; use those for exact reproduction.
+torch
+numpy
+pandas
+pyarrow
+scipy
+matplotlib
+pillow
+huggingface_hub<1.0
+transformers   # 4.45.2 for most notebooks; >=4.57 for the Qwen3-VL judges
+accelerate
+safetensors
+sentencepiece
+protobuf
+timm
+open_clip_torch
+diffusers==0.36.0
+qwen-vl-utils
+image-reward
+hpsv3
+rapidocr_onnxruntime==1.2.3
+lpips
+datasets
+wordfreq
+ftfy
+regex
+arabic-reshaper
+python-bidi
